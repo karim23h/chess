@@ -5,7 +5,7 @@
 #
 # match yuzlik:
 #     case 1:
-#         print("bir yuz" , end ='')
+#         print("bir yuzz" , end ='')
 #     case 2:
 #         print("ikki yuz" , end ='')
 #     case 3:
